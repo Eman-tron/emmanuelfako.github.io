@@ -1,0 +1,48 @@
+---
+title: ""
+pagetitle: "Dizani Consulting x Albany Bakery | Emmanuel Fako"
+toc: false
+page-layout: full
+---
+
+::: {.section}
+
+[← Back to Portfolio](../portfolio.qmd)
+
+# Consulting: Dizani x Albany Bakery - Work Measurement, OEE & Process Standardization {.section-title}
+**Context:** Consulting Engagement (September - October 2026) · Dizani Consulting & Albany Bakery
+
+A one-month billed consulting project evaluating hygiene and sanitation operations in a high-throughput bakery plant to establish labor baselines, standardize workflows, and reduce operational cost.
+
+---
+
+### The Problem
+* High-throughput plant environments rely on disciplined sanitation turnaround and ongoing hygiene support, yet the operation lacked accurate time-studied baselines across its ~16 hygiene and sanitation operators.
+* Client leadership needed empirical labor utilization metrics, Overall Equipment Effectiveness (OEE) tracking, and formal operating standards to strengthen contractor performance management and curb idle time.
+
+### The Approach
+* **Work Measurement & Time Studies:** Conducted comprehensive time-and-motion studies and direct work measurement across ~16 hygiene and sanitation operators inside a live, large-scale production environment to establish defensible operational baselines.
+* **Utilization, OEE & Leader Standard Work:** Analyzed labor utilization rates, calculated process efficiency and OEE, and designed practical Leader Standard Work (LSW) routines to eliminate idle time and optimize service resource allocation.
+* **SOPs & Process Documentation:** Authored formal process documentation, standard operating procedures (SOPs), and structured operational review reports to anchor sustainable floor execution.
+
+### The Outcome
+* Synthesized raw time-study data into clear executive-level recommendations highlighting specific workflow bottlenecks and cost-reduction levers.
+* Equipped client leadership with measurable performance standards, contractor accountability baselines, and practical frameworks for long-term process standardization.
+
+::: {.case-note}
+**Note on Confidentiality:** Out of respect for client confidentiality and proprietary plant operations, no photographs, raw time-study sheets, or internal SOP documents are published on this page.
+:::
+
+::: {.case-nav}
+::: {.case-nav-prev}
+[← Previous: Maintenance ERP](maintenance-erp.qmd)
+:::
+::: {.case-nav-index}
+[All Projects](../portfolio.qmd)
+:::
+::: {.case-nav-next}
+[Next: Dizani 2025 Internship →](dizani-2025.qmd)
+:::
+:::
+
+:::

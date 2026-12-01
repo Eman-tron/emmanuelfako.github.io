@@ -110,7 +110,7 @@ While the subsystem coordinates 9 operational events and 3 executive reports, fo
 [All Projects](../portfolio.qmd)
 :::
 ::: {.case-nav-next}
-[Next: Dizani 2025 Internship →](dizani-2025.qmd)
+[Next: Dizani x Albany Bakery →](dizani-albany.qmd)
 :::
 :::
 

@@ -7,14 +7,14 @@ page-layout: full
 
 ::: {.section}
 # Portfolio {.section-title}
-Selected academic, industrial internship, and personal engineering projects.
+Selected academic, consulting, internship, and personal engineering projects.
 
 ```{=html}
 <div class="filter-bar" role="group" aria-label="Filter projects by category">
-  <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All (10)</button>
+  <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All (11)</button>
   <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems &amp; Software</button>
   <button type="button" class="filter-btn" data-filter="iot" aria-pressed="false">IoT &amp; Hardware</button>
-  <button type="button" class="filter-btn" data-filter="operations" aria-pressed="false">Operations &amp; Internships</button>
+  <button type="button" class="filter-btn" data-filter="operations" aria-pressed="false">Operations &amp; Consulting</button>
 </div>
 ```
 
@@ -49,6 +49,22 @@ Designed and validated a privacy-preserving Bluetooth Low Energy (BLE) pipeline 
 Architected an end-to-end ERP maintenance subsystem for manufacturing operations, integrating MS SQL Server relational modeling with a C# .NET desktop application across 9 core maintenance events and executive KPIs.
 
 [Read more →](projects/maintenance-erp.qmd){.project-link}
+:::
+:::
+
+::: {.project-card data-categories="operations"}
+[![Dizani Consulting Albany Bakery](images/dizani.png)](projects/dizani-albany.qmd)
+
+::: {.project-card-body}
+### [Consulting: Dizani x Albany Bakery - Work Measurement, OEE & LSW](projects/dizani-albany.qmd)
+
+::: {.project-tags}
+[Consulting]{.tag} [Time Studies]{.tag} [OEE & LSW]{.tag} [SOPs]{.tag} [Process Standardization]{.tag}
+:::
+
+One-month consulting engagement measuring ~16 hygiene and sanitation operators at a high-throughput bakery plant, establishing OEE baselines, Leader Standard Work routines, SOPs, and executive cost-reduction recommendations.
+
+[Read more →](projects/dizani-albany.qmd){.project-link}
 :::
 :::
 

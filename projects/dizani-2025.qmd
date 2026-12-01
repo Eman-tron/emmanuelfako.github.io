@@ -48,7 +48,7 @@ A high-impact process engineering internship focused on digitizing factory perfo
 
 ::: {.case-nav}
 ::: {.case-nav-prev}
-[← Previous: Maintenance ERP](maintenance-erp.qmd)
+[← Previous: Dizani x Albany Bakery](dizani-albany.qmd)
 :::
 ::: {.case-nav-index}
 [All Projects](../portfolio.qmd)
