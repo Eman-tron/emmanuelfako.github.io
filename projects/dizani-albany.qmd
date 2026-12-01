@@ -12,21 +12,21 @@ page-layout: full
 # Consulting: Dizani x Albany Bakery - Work Measurement, Utilization & Staffing Optimization {.section-title}
 **Context:** Consulting Engagement (September - October 2026) · Dizani Consulting & Albany Bakery
 
-A one-month billed consulting engagement evaluating hygiene and sanitation capacity inside a high-throughput bakery plant to uncover operational inefficiencies, right-size resource allocation, and reduce operating costs.
+A one-month consulting engagement evaluating hygiene and sanitation capacity inside a high-throughput bakery plant to uncover operational inefficiencies, right-size resource allocation, and reduce operating costs.
 
 ---
 
 ### The Problem
-* Large-scale food manufacturing facilities carry significant recurring hygiene and sanitation labor costs, yet the plant lacked empirical work-measurement baselines to verify whether ~16 contracted operators matched true workload demand.
+* Large-scale food manufacturing facilities carry recurring hygiene and sanitation labor costs, yet the plant lacked empirical work-measurement baselines to verify whether contracted operators matched true workload demand.
 * Client leadership needed objective visibility into actual productive utilization versus idle and non-value-added time to manage contractor performance and curb unnecessary expenditure.
 
 ### The Approach
 * **Direct Work Measurement & Time Studies:** Conducted floor-level time-and-motion studies across ~16 hygiene and sanitation operators in a live, high-throughput plant environment to measure true task durations, overlapping responsibilities, and idle intervals.
 * **Labor Utilization & OEE Analysis:** Calculated real labor utilization, process efficiency, and Overall Equipment Effectiveness (OEE) across shifts, isolating structural bottlenecks and areas where staffing exceeded operational demand.
-* **Control Frameworks & Documentation:** Paired staffing recommendations with Leader Standard Work (LSW) routines, formal process documentation, and supporting Standard Operating Procedures (SOPs) so management could enforce and sustain the leaner operating model.
+* **Control Frameworks & Documentation:** Paired staffing recommendations with Leader Standard Work (LSW) routines, formal process documentation, and supporting Time Studies so management could enforce and sustain the leaner operating model.
 
 ### The Outcome
-* Delivered a data-backed operational review to client leadership quantifying utilization gaps, pinpointing workflow inefficiencies, and identifying concrete resource-reallocation and cost-reduction opportunities.
+* Delivered a data-backed operational review to client leadership quantifying utilization gaps, pinpointing workflow inefficiencies, and identifying resource-reallocation and cost-reduction opportunities.
 * Established objective contractor performance baselines and practical capacity benchmarks to align floor staffing with actual plant throughput.
 
 ::: {.case-note}

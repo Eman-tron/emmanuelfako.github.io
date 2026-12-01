@@ -22,9 +22,9 @@ An enterprise-grade maintenance management subsystem designed for manufacturing 
 * **Absence of Executive Decision Support:** Operations leadership lacked consolidated metrics (such as failure frequency by machine model, technician repair benchmarks, and scheduled vs reactive maintenance spend) needed for capital planning.
 
 ### The Approach & Systems Architecture
-* **Systems Architecture & Technical Lead:** Spearheaded the data architecture within a collaborative team, taking primary ownership of the Global EERD, inter-module data dependencies, and complex multi-table transactional workflows. Guided team members across module boundaries to ensure schema consistency between production, maintenance, and inventory.
+* **Systems Architecture & Technical Lead:** Spearheaded the data architecture within a collaborative team, taking primary ownership of the Departmental EERD, inter-module data dependencies, Data Flow Diagrams, and complex multi-table transactional workflows. Guided team members across module boundaries to ensure schema consistency between production, maintenance, and inventory.
 * **Normalized Relational Schema (3NF):** Designed the database in MS SQL Server, enforcing Third Normal Form (3NF) across all operational entities (`Machines`, `FailureTypes`, `Failures`, `Repairs`, `SpareParts`, `Repairs_SpareParts`, `ScheduledMaintenance`) with strict referential integrity, automated audit timestamps, and cascading constraints.
-* **C# .NET Desktop Application & ADO.NET:** Developed a modular Windows Forms interface in Visual Studio 2022 with parameterised queries, input validation, and transactional business logic that decrements warehouse stock and calculates total repair costs upon work-order sign-off.
+* **Website** Developed a Windows Forms interface in Visual Studio with parameterised queries, input validation, and transactional business logic that decrements warehouse stock and calculates total repair costs upon work-order sign-off.
 
 ---
 
