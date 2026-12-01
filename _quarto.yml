@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - "images/blesmart/**"
+    - "images/rootguard/**"
     - "images/ee_dashboard.pdf"
     - "images/ergos_report.pdf"
     - "images/supplier_decison.pdf"

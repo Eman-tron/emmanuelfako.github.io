@@ -85,7 +85,7 @@ Led process optimization initiatives at Coricraft and Beekman Canopies, digitizi
 :::
 
 ::: {.project-card data-categories="iot"}
-[![RootGuard Soil Monitor](images/rootguard_card.png)](projects/rootguard.qmd)
+[![RootGuard IoT Soil Moisture Monitor](images/rootguard/card.jpg)](projects/rootguard.qmd)
 
 ::: {.project-card-body}
 ### [RootGuard: IoT Soil Moisture Monitor](projects/rootguard.qmd)
