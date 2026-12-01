@@ -48,6 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/bootstrap/bootstrap-34383ab407711c9051ff0c8b9a65adc8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/bootstrap/bootstrap-dark-dfa25673fad92089dabd8dce756b1c84.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/bootstrap/bootstrap-34383ab407711c9051ff0c8b9a65adc8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -356,11 +359,53 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <hr>
 </section>
-<section id="photos-build-log-coming-soon" class="level3">
-<h3 class="anchored" data-anchor-id="photos-build-log-coming-soon">Photos &amp; Build Log (Coming Soon)</h3>
-<div class="case-note">
-<p>Photos of the Autodesk Inventor model, the reworked board, and the sensor sitting in the Monstera pot will be added here soon.</p>
+<section id="project-visuals" class="level3">
+<h3 class="anchored" data-anchor-id="project-visuals">Project Visuals</h3>
+<p><strong>Live In-Pot Test &amp; OLED Glance Mode</strong></p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/rootguard/oled_live.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Live OLED Moisture &amp; Battery Readout"><img src="../images/rootguard/oled_live.jpg" class="img-fluid figure-img" alt="Live OLED Moisture &amp; Battery Readout"></a></p>
+<figcaption>Live OLED Moisture &amp; Battery Readout</figcaption>
+</figure>
 </div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/rootguard/card.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Assembled Unit &amp; Capacitive Soil Probe"><img src="../images/rootguard/card.jpg" class="img-fluid figure-img" alt="Assembled Unit &amp; Capacitive Soil Probe"></a></p>
+<figcaption>Assembled Unit &amp; Capacitive Soil Probe</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p><strong>Custom 3D-Printed Enclosure (Autodesk Inventor)</strong></p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/rootguard/enclosure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="OLED Cutout &amp; Tactile Wake Button"><img src="../images/rootguard/enclosure.jpg" class="img-fluid figure-img" alt="OLED Cutout &amp; Tactile Wake Button"></a></p>
+<figcaption>OLED Cutout &amp; Tactile Wake Button</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/rootguard/case_open.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Snap-Fit 3D-Printed Enclosure Housing"><img src="../images/rootguard/case_open.jpg" class="img-fluid figure-img" alt="Snap-Fit 3D-Printed Enclosure Housing"></a></p>
+<figcaption>Snap-Fit 3D-Printed Enclosure Housing</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p><strong>Benchtop Debugging &amp; Schematic Tracing</strong> <img src="../images/rootguard/workbench.jpg" class="img-fluid" alt="ESP32-C5 Benchtop Integration &amp; Pinout Forensics"></p>
+<p><strong>Quick Demo in the Monstera Pot</strong> <em>Placing the capacitive probe into the root zone and tapping the wake button to read live moisture and battery telemetry.</em></p>
+<video controls="" playsinline="" muted="" preload="none" poster="../images/rootguard/demo_poster.jpg" aria-label="RootGuard live test in Monstera pot" style="display:block;width:100%;max-width:360px;margin:1rem auto 2rem;border-radius:8px;border:1px solid var(--border);"><source src="../images/rootguard/demo.mp4" type="video/mp4"></video>
 <div class="case-nav">
 <div class="case-nav-prev">
 <p><a href="../projects/dizani-2025.html">← Previous: Dizani 2025 Internship</a></p>
@@ -811,6 +856,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
