@@ -159,28 +159,28 @@ Final-year thesis focused on privacy-preserving BLE edge telemetry and machine l
 ::: {.skill-card}
 ### Systems, Software & Databases {.skill-card-title}
 ::: {.skill-tags}
-[Python]{.skill-tag} [C# .NET]{.skill-tag} [MS SQL Server]{.skill-tag} [SQL]{.skill-tag} [R]{.skill-tag} [Embedded C++]{.skill-tag} [Visual Studio]{.skill-tag} [Git & Quarto]{.skill-tag}
+[Python]{.skill-tag} [C# .NET]{.skill-tag} [MS SQL Server]{.skill-tag} [SQL]{.skill-tag} [R]{.skill-tag} [Embedded C++]{.skill-tag} [Visual Studio]{.skill-tag} [Git & Quarto]{.skill-tag} [Supabase PostgreSQL]{.skill-tag} [Information Systems]{.skill-tag} [ERP]{.skill-tag}
 :::
 :::
 
 ::: {.skill-card}
 ### IoT, Telemetry & Analytics {.skill-card-title}
 ::: {.skill-tags}
-[ESP32 / IoT]{.skill-tag} [Node-RED]{.skill-tag} [MQTT]{.skill-tag} [InfluxDB]{.skill-tag} [Grafana]{.skill-tag} [Machine Learning (WKNN / Clustering)]{.skill-tag} [OCR (EasyOCR)]{.skill-tag} [Engineering Statistics]{.skill-tag}
+[ESP32 / IoT]{.skill-tag} [Node-RED]{.skill-tag} [MQTT]{.skill-tag} [InfluxDB]{.skill-tag} [Grafana]{.skill-tag} [Machine Learning]{.skill-tag} [OCR (EasyOCR)]{.skill-tag} [Engineering Statistics]{.skill-tag}
 :::
 :::
 
 ::: {.skill-card}
 ### Operations, Lean & Quality {.skill-card-title}
 ::: {.skill-tags}
-[Lean Manufacturing]{.skill-tag} [OEE Analysis]{.skill-tag} [Value Stream Mapping]{.skill-tag} [Time & Motion Studies]{.skill-tag} [Facility Layout Design]{.skill-tag} [Quality Assurance]{.skill-tag} [5S & Per4ma]{.skill-tag}
+[Lean Manufacturing]{.skill-tag} [OEE Analysis]{.skill-tag} [Value Stream Mapping]{.skill-tag} [Time & Motion Studies]{.skill-tag} [Facility Layout Design]{.skill-tag} [Quality Assurance]{.skill-tag} [5S]{.skill-tag} [Process Improvement]{.skill-tag} [Project Management]{.skill-tag}
 :::
 :::
 
 ::: {.skill-card}
 ### Engineering, CAD & Management {.skill-card-title}
 ::: {.skill-tags}
-[Autodesk Inventor]{.skill-tag} [Operations Research]{.skill-tag} [Simulation Modeling]{.skill-tag} [MS Project (EVA)]{.skill-tag} [Advanced Excel]{.skill-tag} [Supply Chain (S&OP / TCO)]{.skill-tag} [AlphaCam Nesting]{.skill-tag}
+[Autodesk Inventor]{.skill-tag} [Operations Research]{.skill-tag} [Simulation Modeling]{.skill-tag} [MS Project]{.skill-tag} [Advanced Excel]{.skill-tag} [Supply Chain (S&OP / TCO)]{.skill-tag} [3D Modelling]{.skill-tag} [Enterprise Design]{.skill-tag} [Visio]{.skill-tag}
 :::
 :::
 

@@ -107,7 +107,7 @@ A battery-powered soil monitor built to keep my Monstera alive. Designed a 3D-pr
 ### [EasyEquities Portfolio Tracker](projects/ee-tracker.qmd)
 
 ::: {.project-tags}
-[Python]{.tag} [C# .NET]{.tag} [OCR]{.tag} [Excel Automation]{.tag} [Finance]{.tag}
+[Personal Project]{.tag} [Python]{.tag} [C# .NET]{.tag} [OCR]{.tag} [Excel Automation]{.tag} [Finance]{.tag}
 :::
 
 Built a C# desktop application and Python script to extract portfolio data from screenshots using OCR (Optical Character Recognition) and automatically update a custom Excel tracking dashboard.
