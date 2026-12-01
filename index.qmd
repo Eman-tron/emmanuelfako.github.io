@@ -70,13 +70,13 @@ Architected an end-to-end ERP maintenance subsystem for manufacturing operations
 [![Dizani Consulting Albany Bakery](images/dizani.png)](projects/dizani-albany.qmd)
 
 ::: {.project-card-body}
-### [Consulting: Dizani x Albany Bakery - Work Measurement, OEE & LSW](projects/dizani-albany.qmd)
+### [Consulting: Dizani x Albany Bakery - Utilization, OEE & Staffing Optimization](projects/dizani-albany.qmd)
 
 ::: {.project-tags}
-[Consulting]{.tag} [Time Studies]{.tag} [OEE & LSW]{.tag} [SOPs]{.tag}
+[Consulting]{.tag} [Work Measurement]{.tag} [Utilization & OEE]{.tag} [Cost Reduction]{.tag}
 :::
 
-One-month consulting engagement measuring ~16 hygiene and sanitation operators at a high-throughput bakery plant, establishing OEE baselines, Leader Standard Work routines, SOPs, and executive cost-reduction recommendations.
+One-month consulting engagement measuring ~16 hygiene and sanitation operators at a high-throughput bakery plant, identifying utilization gaps, right-sizing resource allocation, and delivering executive cost-reduction recommendations.
 
 [Read more →](projects/dizani-albany.qmd){.project-link}
 :::
@@ -99,9 +99,9 @@ One-month consulting engagement measuring ~16 hygiene and sanitation operators a
 [Sep - Oct 2026]{.timeline-date}
 :::
 
-- Conducted comprehensive time-and-motion studies and direct work measurement across ~16 hygiene and sanitation operators in a high-throughput plant environment.
-- Analyzed labor utilization, calculated process efficiency and OEE, and developed Leader Standard Work (LSW) routines to eliminate idle time and optimize resource allocation.
-- Authored formal process documentation, SOPs, and executive operational review reports supporting contractor performance management and cost reduction.
+- Conducted direct work measurement and time-and-motion studies across ~16 hygiene and sanitation operators in a high-throughput plant to establish empirical workload baselines.
+- Analyzed labor utilization, process efficiency, and OEE to pinpoint idle capacity, overlapping duties, and opportunities to right-size service resource allocation.
+- Delivered executive operational reviews, Leader Standard Work (LSW) routines, and supporting process documentation to drive measurable contractor cost reduction.
 :::
 
 ::: {.timeline-item}

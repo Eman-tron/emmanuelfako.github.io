@@ -56,13 +56,13 @@ Architected an end-to-end ERP maintenance subsystem for manufacturing operations
 [![Dizani Consulting Albany Bakery](images/dizani.png)](projects/dizani-albany.qmd)
 
 ::: {.project-card-body}
-### [Consulting: Dizani x Albany Bakery - Work Measurement, OEE & LSW](projects/dizani-albany.qmd)
+### [Consulting: Dizani x Albany Bakery - Utilization, OEE & Staffing Optimization](projects/dizani-albany.qmd)
 
 ::: {.project-tags}
-[Consulting]{.tag} [Time Studies]{.tag} [OEE & LSW]{.tag} [SOPs]{.tag} [Process Standardization]{.tag}
+[Consulting]{.tag} [Work Measurement]{.tag} [Utilization & OEE]{.tag} [Staffing Optimization]{.tag} [Cost Reduction]{.tag}
 :::
 
-One-month consulting engagement measuring ~16 hygiene and sanitation operators at a high-throughput bakery plant, establishing OEE baselines, Leader Standard Work routines, SOPs, and executive cost-reduction recommendations.
+One-month consulting engagement measuring ~16 hygiene and sanitation operators at a high-throughput bakery plant, identifying utilization gaps, right-sizing resource allocation, and delivering executive cost-reduction recommendations.
 
 [Read more →](projects/dizani-albany.qmd){.project-link}
 :::
